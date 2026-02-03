@@ -1,0 +1,27 @@
+# Memory Management Rules
+
+When the user indicates they want to deprecate something (e.g., "don't use", "switch to", "deprecated"):
+
+1. Identify the deprecated content
+2. Move it to a separate "deprecated" section or file
+3. Add timestamp and reason
+4. Remove from active context
+
+## Deprecation Signals
+- "We're switching to X" → previous solution deprecated
+- "Y is no longer needed" → Y deprecated
+- "Replace Y with X" → Y deprecated
+
+## Project Knowledge
+
+<!-- Add your project-specific rules and knowledge here -->
+
+### Tech Stack
+- Language: 
+- Framework: 
+- Style: Follow project conventions
+
+### Commands
+- Build: 
+- Test: 
+- Lint: 
